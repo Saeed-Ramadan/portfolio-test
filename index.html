@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saeed Ramadan — React Front-End Developer</title>
+  <meta name="description" content="Portfolio of Saeed Ramadan, a Front-End Developer specializing in React, TypeScript, responsive web interfaces, and modern design systems." />
+  <meta name="author" content="Saeed Ramadan" />
+  <meta name="theme-color" content="#D81B60" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Saeed Ramadan — Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 68 48" width="52" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="68" height="48" rx="13" class="logo-bg" />
+            <path d="M16 16L9 24L16 32" class="logo-bracket" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M31.5 18.2C31.5 16.4 29.8 15.2 27.3 15.2C24.9 15.2 23.3 16.3 23.3 18C23.3 19.6 24.7 20.4 27.4 21L28.8 21.3C31.4 21.9 32.7 23.1 32.7 25.1C32.7 27.5 30.6 29.1 27.5 29.1C24.6 29.1 22.7 27.7 22.4 25.6" class="logo-letters" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M36.8 29V15.4H41.6C44 15.4 45.6 16.8 45.6 19.1C45.6 21.3 44 22.7 41.6 22.7H36.8M41.4 22.7L45.9 29" class="logo-letters" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M53.2 15L49.5 33" class="logo-bracket" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M56.5 16L62.5 24L56.5 32" class="logo-bracket" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Saeed Ramadan</span>
+          <span class="brand-role">React Front-End</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="Switch to dark theme" title="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm header-cta">Let's Talk</a>
+        <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+          <li><a href="#testimonials" class="mobile-nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <a href="#contact" class="btn btn-primary btn-full">Start a Conversation</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Saeed Ramadan &mdash; Front-End Developer</p>
+          <h1 class="hero-title">Crafting fast, <em class="serif-accent">expressive</em> React interfaces built to scale.</h1>
+          <p class="hero-subtitle">
+            I design and engineer responsive web applications with <strong>React</strong>, modern
+            <strong>JavaScript</strong>, and clean <strong>CSS architecture</strong> &mdash; turning complex product
+            ideas into intuitive, accessible experiences.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="hero-projects-cta">
+              Explore Selected Work
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="hero-contact-cta">Get in Touch</a>
+          </div>
+          <dl class="hero-metrics" aria-label="Career highlights">
+            <div class="metric-item"><dt>Experience</dt><dd>3+ Years</dd></div>
+            <div class="metric-item"><dt>Interfaces Shipped</dt><dd>25+ Apps</dd></div>
+            <div class="metric-item"><dt>Performance Avg</dt><dd>98 Lighthouse</dd></div>
+          </dl>
+        </div>
+
+        <aside class="hero-showcase reveal" aria-label="Interactive developer profile preview">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="code-tabs" role="tablist" aria-label="Showcase view mode">
+                <button type="button" role="tab" class="code-tab is-active" id="tab-preview" aria-selected="true" aria-controls="panel-preview" data-tab="preview">Preview</button>
+                <button type="button" role="tab" class="code-tab" id="tab-source" aria-selected="false" aria-controls="panel-source" data-tab="source">Profile.jsx</button>
+              </div>
+            </div>
+            <div class="code-card-body">
+              <div class="showcase-panel" id="panel-preview" role="tabpanel" aria-labelledby="tab-preview">
+                <div class="dev-card-top">
+                  <div class="dev-monogram" aria-hidden="true">&lt;SR/&gt;</div>
+                  <div>
+                    <p class="dev-name">Saeed Ramadan</p>
+                    <p class="dev-meta">React Front-End Developer &middot; Cairo, EG</p>
+                  </div>
+                </div>
+                <div class="dev-focus-list">
+                  <div class="dev-focus-row"><span class="focus-label">Core Stack</span><span class="focus-val">React &middot; TypeScript &middot; Next.js</span></div>
+                  <div class="dev-focus-row"><span class="focus-label">Craft Focus</span><span class="focus-val">Design Systems &amp; Responsive UI</span></div>
+                  <div class="dev-focus-row"><span class="focus-label">Availability</span><span class="focus-val focus-available">Open for New Roles</span></div>
+                </div>
+                <div class="dev-stack-pills"><span>React 19</span><span>JavaScript ES24</span><span>TypeScript</span><span>CSS3</span><span>HTML5</span></div>
+              </div>
+              <div class="showcase-panel" id="panel-source" role="tabpanel" aria-labelledby="tab-source" hidden>
+<pre class="code-block"><code><span class="tok-kw">import</span> { useState } <span class="tok-kw">from</span> <span class="tok-str">'react'</span>;
+
+<span class="tok-kw">export function</span> <span class="tok-fn">DeveloperProfile</span>() {
+  <span class="tok-kw">const</span> [focus] = <span class="tok-fn">useState</span>(<span class="tok-str">'React &amp; UI Craft'</span>);
+
+  <span class="tok-kw">return</span> (
+    &lt;<span class="tok-tag">Engineer</span>
+      <span class="tok-prop">name</span>=<span class="tok-str">"Saeed Ramadan"</span>
+      <span class="tok-prop">role</span>=<span class="tok-str">"Front-End Developer"</span>
+      <span class="tok-prop">stack</span>={[<span class="tok-str">'React'</span>, <span class="tok-str">'JS'</span>, <span class="tok-str">'HTML'</span>, <span class="tok-str">'CSS'</span>]}
+      <span class="tok-prop">focus</span>={focus}
+      <span class="tok-prop">responsive</span>
+    /&gt;
+  );
+}</code></pre>
+              </div>
+            </div>
+            <div class="code-card-footer">
+              <span class="mono-note">Local time in Cairo: <strong id="cairo-time">--:--</strong></span>
+              <a href="#contact" class="inline-link">Hire or collaborate &rarr;</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">01 &mdash; About Me</p>
+          <h2 class="section-title">Engineering interfaces with clarity and <em class="serif-accent">intention</em>.</h2>
+        </div>
+        <div class="about-grid">
+          <figure class="about-media reveal">
+            <img src="assets/images/about-workspace.svg" alt="Minimalist front-end developer desk setup with blush rose accents" width="640" height="460" />
+            <figcaption class="about-caption"><span>Cairo, Egypt</span><span>Focused on clean architecture &amp; tactile UI</span></figcaption>
+          </figure>
+          <div class="about-content reveal">
+            <p class="lead-paragraph">Hi, I'm <strong>Saeed Ramadan</strong> &mdash; a Front-End Developer passionate about building modern, maintainable web applications with <strong>React</strong> and core web standards.</p>
+            <p class="body-paragraph">I bridge the gap between thoughtful design and production engineering. Whether architecting reusable component libraries, optimizing Core Web Vitals, or refining responsive layouts across every viewport, I care deeply about the details users feel every day.</p>
+            <div class="pillars-list">
+              <article class="pillar-item"><h3>Component Architecture</h3><p>Modular, composable React components with predictable state flow and clean separation of concerns.</p></article>
+              <article class="pillar-item"><h3>Responsive &amp; Accessible UI</h3><p>Fluid mobile-first layouts built with semantic HTML, keyboard navigation, and WCAG AA contrast.</p></article>
+              <article class="pillar-item"><h3>Performance-First Delivery</h3><p>Lightweight bundles, smooth 60fps interactions, and fast load times on real-world devices.</p></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">02 &mdash; Technical Stack</p>
+          <h2 class="section-title">Tools &amp; technologies I build with daily.</h2>
+          <p class="section-lead">Grounded in HTML, CSS, and JavaScript fundamentals, and specialized in the modern React ecosystem.</p>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <p class="eyebrow">03 &mdash; Selected Work</p>
+            <h2 class="section-title">Featured React &amp; Front-End projects.</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category" id="project-filters">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+            <button type="button" class="filter-btn" data-filter="saas">SaaS / Web App</button>
+            <button type="button" class="filter-btn" data-filter="design-system">Design System</button>
+          </div>
+        </div>
+        <p class="projects-count" id="projects-count" aria-live="polite"></p>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <p class="eyebrow">04 &mdash; Experience &amp; Education</p>
+            <h2 class="section-title">My engineering journey so far.</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter timeline entries" id="timeline-filters">
+            <button type="button" class="filter-btn is-active" data-timeline="all">All</button>
+            <button type="button" class="filter-btn" data-timeline="work">Experience</button>
+            <button type="button" class="filter-btn" data-timeline="education">Education</button>
+          </div>
+        </div>
+        <ol class="timeline" id="timeline-list"></ol>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">05 &mdash; Recommendations</p>
+          <h2 class="section-title">Kind words from teammates &amp; collaborators.</h2>
+        </div>
+        <div class="testimonials-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <p class="eyebrow">06 &mdash; Get in Touch</p>
+            <h2 class="section-title">Let's build something <em class="serif-accent">memorable</em> together.</h2>
+            <p class="body-paragraph">Looking for a dedicated React Front-End Developer for your product team or an upcoming project? Send a message or reach out directly &mdash; I typically respond within 24 hours.</p>
+            <div class="direct-contact-card">
+              <div>
+                <span class="direct-label">Direct Email</span>
+                <a href="mailto:saeed.ramadan.dev@gmail.com" class="direct-email" id="direct-email-link">saeed.ramadan.dev@gmail.com</a>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn">Copy Email</button>
+            </div>
+            <div class="social-row" aria-label="Social links">
+              <a href="https://github.com/Saeed-Ramadan" target="_blank" rel="noopener noreferrer" class="social-link">GitHub <span aria-hidden="true">&nearr;</span></a>
+              <a href="https://linkedin.com/in/saeedramadan" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn <span aria-hidden="true">&nearr;</span></a>
+              <a href="https://x.com/saeedramadan" target="_blank" rel="noopener noreferrer" class="social-link">X / Twitter <span aria-hidden="true">&nearr;</span></a>
+              <a href="https://codepen.io/saeedramadan" target="_blank" rel="noopener noreferrer" class="social-link">CodePen <span aria-hidden="true">&nearr;</span></a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="e.g. Omar Hassan" autocomplete="name" required />
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" name="email" placeholder="you@company.com" autocomplete="email" required />
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="contact-topic">Project or Inquiry Type</label>
+              <select id="contact-topic" name="topic">
+                <option value="Full-Time React Role">Full-Time React / Front-End Role</option>
+                <option value="Freelance Web Application">Freelance React Web Application</option>
+                <option value="UI Architecture & Design System">UI Architecture / Design System</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your product, timeline, or role..." required></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full" id="contact-submit">Send Message</button>
+            </div>
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-monogram" aria-hidden="true">&lt;SR/&gt;</span>
+        <div>
+          <p class="footer-name">Saeed Ramadan</p>
+          <p class="footer-copy">&copy; <span id="current-year">2026</span> All rights reserved. Built with HTML, CSS &amp; Vanilla JavaScript.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#top" class="back-to-top" id="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-meta" id="modal-meta"></p>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close case study">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-image-wrap"><img id="modal-image" src="" alt="" /></div>
+        <p class="modal-description" id="modal-description"></p>
+        <dl class="modal-metrics" id="modal-metrics"></dl>
+        <div class="modal-section"><h4>Engineering Highlights</h4><ul class="modal-highlights" id="modal-highlights"></ul></div>
+        <div class="modal-section"><h4>Technologies Used</h4><div class="tech-tags" id="modal-tech"></div></div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-live-link">Live Preview &nearr;</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="modal-repo-link">Source Code</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

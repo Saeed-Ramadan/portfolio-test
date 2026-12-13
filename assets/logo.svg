@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56" role="img" aria-label="Saeed Ramadan SR Logo">
+  <defs>
+    <linearGradient id="sr-rose-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D6D" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="68" height="48" rx="14" fill="#1E1118" />
+  <path d="M18 20L11 28L18 36" fill="none" stroke="url(#sr-rose-grad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M33.5 22.2C33.5 20.4 31.8 19.2 29.3 19.2C26.9 19.2 25.3 20.3 25.3 22C25.3 23.6 26.7 24.4 29.4 25L30.8 25.3C33.4 25.9 34.7 27.1 34.7 29.1C34.7 31.5 32.6 33.1 29.5 33.1C26.6 33.1 24.7 31.7 24.4 29.6" fill="none" stroke="#FFF9FB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M38.8 33V19.4H43.6C46 19.4 47.6 20.8 47.6 23.1C47.6 25.3 46 26.7 43.6 26.7H38.8M43.4 26.7L47.9 33" fill="none" stroke="#FFF9FB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M55.2 19L51.5 37" fill="none" stroke="url(#sr-rose-grad)" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M58.5 20L64.5 28L58.5 36" fill="none" stroke="url(#sr-rose-grad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="84" y="27" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.02em" fill="#1E1118">Saeed Ramadan</text>
+  <text x="84" y="42" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="500" letter-spacing="0.06em" fill="#D81B60">REACT FRONT-END</text>
+</svg>
